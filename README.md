@@ -2,8 +2,6 @@
 A compilation presenting the implementation of various data science projects showcasing the knowledge of topics like clustering, classification, time-series analysis, network analysis, dimensionality reduction, phase space reconstruction, and recurrence plot analysis.
 
 ## Short Description of all files-
-### Comparison_Regression_Techniques.ipynb
-This project analyses the data of numerous Airbnb properties across the continental United States and tries to predict the price of these properties while considering many different criteria using various regression techniques. This project also compares the three regression techniques- Linear Regression, Random Forest Regression, and XGBoost Regression for the Airbnb dataset. The project also showcases some very cool visualizations highlighting pertinent dataset information.
 ### Correlation_Dimension.ipynb
 The project discusses computes the intrinsic dimension of second order, ie, correlation dimension by first reproducing the phase space of a dynamical system. Then, calculate the distances between the data points and compute the false nearest neighbors for a given value of dimension. The algorithm continues increasing the dimension until no false nearest neighbors remain.
 ### Henons_Attractor.ipynb and Lorentz_Attractor.ipynb
